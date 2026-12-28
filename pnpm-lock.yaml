@@ -18,8 +18,8 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       turbo:
-        specifier: ^2.11.14
-        version: 2.11.14
+        specifier: ^2.11.17
+        version: 2.11.17
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -37,10 +37,10 @@ importers:
         version: 17.3.0
       '@contentful/vercel-nextjs-toolkit':
         specifier: ^1.6.2
-        version: 1.6.2(next@16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.0)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))
+        version: 1.6.2(next@16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))
       '@next/env':
-        specifier: ^16.5.1
-        version: 16.5.1
+        specifier: ^16.5.3
+        version: 16.5.3
       '@workspace/ui':
         specifier: workspace:*
         version: link:../../packages/ui
@@ -48,11 +48,11 @@ importers:
         specifier: ^11.12.9
         version: 11.12.9(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       lucide-react:
-        specifier: 1.91.0
-        version: 1.91.0(@types/react@19.3.4)(react@19.2.8)
+        specifier: 1.94.0
+        version: 1.94.0(@types/react@19.3.4)(react@19.2.8)
       next:
         specifier: 16.3.3
-        version: 16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.0)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        version: 16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
@@ -79,11 +79,11 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@next/eslint-plugin-next':
-        specifier: ^16.5.1
-        version: 16.5.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
+        specifier: ^16.5.3
+        version: 16.5.3(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@playwright/test':
-        specifier: ^1.66.0
-        version: 1.66.0
+        specifier: ^1.66.1
+        version: 1.66.1
       '@testing-library/jest-dom':
         specifier: ^7.0.1
         version: 7.0.1(@testing-library/dom@10.4.1)(vitest@4.1.12)
@@ -121,8 +121,8 @@ importers:
         specifier: ^3.0.1
         version: 3.0.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       contentful-management:
-        specifier: ^12.21.1
-        version: 12.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        specifier: ^12.21.3
+        version: 12.21.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       eslint:
         specifier: ^10.17.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -148,8 +148,8 @@ importers:
         specifier: ^14.0.0
         version: 14.0.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint-plugin-turbo:
-        specifier: ^2.11.14
-        version: 2.11.14(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.14)
+        specifier: ^2.11.17
+        version: 2.11.17(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.17)
       globals:
         specifier: ^17.15.0
         version: 17.15.0
@@ -175,8 +175,8 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@next/eslint-plugin-next':
-        specifier: ^16.5.1
-        version: 16.5.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
+        specifier: ^16.5.3
+        version: 16.5.3(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       '@typescript-eslint/eslint-plugin':
         specifier: ^8.76.0
         version: 8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
@@ -208,8 +208,8 @@ importers:
         specifier: ^14.0.0
         version: 14.0.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint-plugin-turbo:
-        specifier: ^2.11.14
-        version: 2.11.14(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.14)
+        specifier: ^2.11.17
+        version: 2.11.17(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.17)
       globals:
         specifier: ^17.15.0
         version: 17.15.0
@@ -222,14 +222,14 @@ importers:
   packages/ui:
     dependencies:
       '@base-ui/react':
-        specifier: ^1.9.0
-        version: 1.9.0(@types/react@19.3.4)(date-fns@4.4.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^1.10.0
+        version: 1.10.0(@types/react@19.3.4)(date-fns@4.4.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-avatar':
-        specifier: ^1.3.4
-        version: 1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^1.3.5
+        version: 1.3.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-slot':
-        specifier: ^1.5.3
-        version: 1.5.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+        specifier: ^1.5.4
+        version: 1.5.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -240,8 +240,8 @@ importers:
         specifier: ^2.1.1
         version: 2.1.1
       lucide-react:
-        specifier: 1.91.0
-        version: 1.91.0(@types/react@19.3.4)(react@19.2.8)
+        specifier: 1.94.0
+        version: 1.94.0(@types/react@19.3.4)(react@19.2.8)
       react:
         specifier: 19.2.8
         version: 19.2.8
@@ -262,8 +262,8 @@ importers:
         specifier: ^4.3.5
         version: 4.3.5
       '@turbo/gen':
-        specifier: ^2.11.14
-        version: 2.11.14(@types/node@24.19.5)
+        specifier: ^2.11.17
+        version: 2.11.17(@types/node@24.19.5)
       '@types/node':
         specifier: ^24.19.5
         version: 24.19.5
@@ -301,8 +301,8 @@ importers:
         specifier: ^7.1.1
         version: 7.1.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)
       eslint-plugin-turbo:
-        specifier: ^2.11.14
-        version: 2.11.14(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.14)
+        specifier: ^2.11.17
+        version: 2.11.17(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.17)
       globals:
         specifier: ^17.15.0
         version: 17.15.0
@@ -404,9 +404,8 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@base-ui/react@1.9.0':
-    resolution: {integrity: sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ==}
-    engines: {node: '>=14.0.0'}
+  '@base-ui/react@1.10.0':
+    resolution: {integrity: sha512-2Q9d8oJc8kLosXENpQrEknEKWq21CRn/Ow9IPR1JeCWryZAse3mnfzLnKIhH4qbePSenfFP8rUuSG8lhCknBBg==}
     peerDependencies:
       '@date-fns/tz': ^1.2.0
       '@types/react': ^17 || ^18 || ^19
@@ -421,8 +420,8 @@ packages:
       date-fns:
         optional: true
 
-  '@base-ui/utils@0.5.0':
-    resolution: {integrity: sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A==}
+  '@base-ui/utils@0.6.0':
+    resolution: {integrity: sha512-zLmpsv3so/UFg9AwCFWKUHKQFwltkotaozIlfOYgSqlyIwTyaMwHijpcLZicXcuxiz5hxeeIVBA4IGjoRQ/vhQ==}
     peerDependencies:
       '@types/react': ^17 || ^18 || ^19
       react: ^17 || ^18 || ^19
@@ -1248,11 +1247,11 @@ packages:
   '@next/env@16.3.3':
     resolution: {integrity: sha512-U2eYQRwXj+dsqxV79zFqExDdatnNY/ZWc2nsJU1p/OgT7fd3dXwlF6OjYaFQCfMoeTA19PWq+wVmYgimVA+V+g==}
 
-  '@next/env@16.5.1':
-    resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
+  '@next/env@16.5.3':
+    resolution: {integrity: sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==}
 
-  '@next/eslint-plugin-next@16.5.1':
-    resolution: {integrity: sha512-3OZEjHBzhqx7EdtYsF0H+u4uDoebQoCsZvnMudKtLV03CYk8dCf2RO+JrvneQHjjlSckQT8QAY7dDE9JRraqrg==}
+  '@next/eslint-plugin-next@16.5.3':
+    resolution: {integrity: sha512-n4h3UnNTOGCuab2o9msLmXKU/mWU8dkUeNzsVdq0tgRBgY3vvhR1W01vE3TfUkqvZdDnLQPd9WW4WjVgGRiqpw==}
 
   '@next/swc-darwin-arm64@16.3.3':
     resolution: {integrity: sha512-8Hiv32QJPwdV6KYJ8meR9SBA061tQqnIKTJDocvOXlEQqib0xMFpzArosuffFUUc0sslbh7QQ8a3Yey1QV8EIw==}
@@ -1330,13 +1329,13 @@ packages:
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  '@playwright/test@1.66.0':
-    resolution: {integrity: sha512-P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==}
+  '@playwright/test@1.66.1':
+    resolution: {integrity: sha512-JDVkFvGJAOGyod8pCw6ts/Xz/IWaL0zo9VFLMRwZhrHocq2jEohmLJo1urZBTISHj2OGodaJX9y+O5Jpi85TgA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@radix-ui/react-avatar@1.3.4':
-    resolution: {integrity: sha512-wgA98nHL1U5faQueQpi1J0lDUEgkoQDNUK3TrOhS6fhxEKAhTCNuZYfUG9DdJmh1jlS6ZakWU5pFKxfApby/tg==}
+  '@radix-ui/react-avatar@1.3.7':
+    resolution: {integrity: sha512-lWt3sPVpo7XwbVdshUdrZPMJmD7QQ5b0qxZm22otMsuUbKKUzjZ0TMBXOTB+a6TZ+B5+3UXAV1FxhsrrpQpNAg==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1366,8 +1365,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-primitive@2.2.3':
-    resolution: {integrity: sha512-ZjzQ6DzzYzcdRDYq9IuA5sjee7PN+a0/WvFzfTuhrWk8KVSZzheX+9FKi5gytinF0WDf72LLP5xlyDg6dlduIg==}
+  '@radix-ui/react-primitive@2.2.6':
+    resolution: {integrity: sha512-gpyDXMXYnkTv3rS8lC66Kxg0Aeusw6NV6fXCG7TGycT2fM8QvIY5dzvK3cNeThge+Z86J0IAe/9kTjwX6DYFzA==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1379,8 +1378,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-slot@1.5.3':
-    resolution: {integrity: sha512-PUCzX7PM79VFt+jMLiZGZc6zUYrslrWvUt6aqDZJmH8/5Jlt4rio6ctY7IReD3Uyjn8wW11xorBuwX8bvbxL1Q==}
+  '@radix-ui/react-slot@1.5.6':
+    resolution: {integrity: sha512-+5t2MtYBO7toEjd5qM+VbYdRJj7q1pBZm0QuPweGew8zuGNHG8Vkjx6HIjUESQY2IwD87MFqt45iPJDYTRvVig==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1388,8 +1387,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-use-callback-ref@1.1.7':
-    resolution: {integrity: sha512-wu6l4yZ2EFm4UVmBs0yD2yYsvT1n/cOV2t3RBO72qO76DsQOJFobsAGA1yocMN4dYPTvm6Qr6FR2aiu+uxl4Tg==}
+  '@radix-ui/react-use-callback-ref@1.1.9':
+    resolution: {integrity: sha512-+n3+DvTDDjeF2eijuluhN2doHIBs5hWN8hkRc5FfttdLVzUMwJjKDz4zGrbAhERHBEk2QwIKRksXFWWLlmj1Fg==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1406,8 +1405,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-use-layout-effect@1.1.6':
-    resolution: {integrity: sha512-mnR6QNdzRgmbQdGUqsX87EfKC+4xYwrOJcRNAJB8P4GrNOPBovLC+0RNqYCsKY9wVy2UklIL+dnqR9g3WBEMDQ==}
+  '@radix-ui/react-use-layout-effect@1.1.8':
+    resolution: {integrity: sha512-NnWrbnOig1IwmhVYGcsEuQtaMt3c4ujD0Lf8LO/PXo6MQo8mWvPoCJ9dFKrP+Cd9wcUF+7v77fG4rfkwy0NWfw==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1415,8 +1414,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/utils@0.0.5':
-    resolution: {integrity: sha512-oWD8ir4kwvjnW3Qk6NJLRSYxnzZeQWuLX1uGu5X3RR3IXMoGIGRipKLoVAXpYE0AGjZIs3rIQI/LTjN+7/ZmeA==}
+  '@radix-ui/utils@0.0.8':
+    resolution: {integrity: sha512-gPR3zp3NHMuo43ZrcBil2u5m6VaA3FwA7adu+sX18ZWAiP0DXKq0ImYbgpkP8gD6483kWXXqRpr+ogMxLWjntA==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1725,37 +1724,37 @@ packages:
   '@ts-morph/common@0.28.1':
     resolution: {integrity: sha512-W74iWf7ILp1ZKNYXY5qbddNaml7e9Sedv5lvU1V8lftlitkc9Pq1A+jlH23ltDgWYeZFFEqGCD1Ies9hqu3O+g==}
 
-  '@turbo/darwin-64@2.11.14':
-    resolution: {integrity: sha512-ti7YYdhZf2RemBVwDAl1fp3GfpnmSX/mT6tfMzAroFhg6r/b4fB+bTUGLCH8sHDe4Bg2uy91mM4ASsrc84NDRg==}
+  '@turbo/darwin-64@2.11.17':
+    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
     cpu: [x64]
     os: [darwin]
 
-  '@turbo/darwin-arm64@2.11.14':
-    resolution: {integrity: sha512-4kT3JrXkyn9DHvBmwkFJBxN1uz83cXoHl/JSlwyi2QADpVhb63Wj8ItRFNssOQcIl5siU44EL0eiXz7JIBQrng==}
+  '@turbo/darwin-arm64@2.11.17':
+    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
     cpu: [arm64]
     os: [darwin]
 
-  '@turbo/gen@2.11.14':
-    resolution: {integrity: sha512-AARR5MHeAwk+LmfzMWCzR3Tb1pA55Zx8e1GirO6fwJUFqhDQhhTbrSMmUBqABVgJ/JWjsIxZUW91DlewEzFlLg==}
+  '@turbo/gen@2.11.17':
+    resolution: {integrity: sha512-U9eyjIJ2akcYF3kiR6IHZ+iH/4Ck5J8nty6AKD6eVvUj66Aebv3yVptI/QcI2yLJH97SljeVrvxoc72T/pNYSw==}
     hasBin: true
 
-  '@turbo/linux-64@2.11.14':
-    resolution: {integrity: sha512-AqmDeAQy8w4ABe4PQ9letFbE6OW/2VZu+O6yG9mxTPoXtc4kMR3sG6k4oJnzrt01bc7S5csVgxL80zqbp8NMOA==}
+  '@turbo/linux-64@2.11.17':
+    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
     cpu: [x64]
     os: [android, linux]
 
-  '@turbo/linux-arm64@2.11.14':
-    resolution: {integrity: sha512-iOWbqKASlqtE0hvOAgvdxZkAeC/oeZIzkGNpwjXFHZh+VpGo83PkB5e+LHY04f0/0xxOfCTD75fQ4QCKjGk6Mw==}
+  '@turbo/linux-arm64@2.11.17':
+    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
     cpu: [arm64]
     os: [android, linux]
 
-  '@turbo/windows-64@2.11.14':
-    resolution: {integrity: sha512-Yg1b0RZLzcahJiaJKkYdPkFzZjrNBoffe+3moSXsXlHQQD5SW7hrn6xLhwtRdUCjK3wmQbaM9Dt/vKoNun2O5Q==}
+  '@turbo/windows-64@2.11.17':
+    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
     cpu: [x64]
     os: [win32]
 
-  '@turbo/windows-arm64@2.11.14':
-    resolution: {integrity: sha512-jPN+YTn5XkP7OY8Wh2qhdbF4XuBCFjIJDAwse2Vp3hHVCxGnosnKYr4bf7Mm1qECxWdeipFObb9WMhA3fvhEAA==}
+  '@turbo/windows-arm64@2.11.17':
+    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
     cpu: [arm64]
     os: [win32]
 
@@ -2202,8 +2201,8 @@ packages:
     resolution: {integrity: sha512-KsqIZ65q1A6IP55sxTfuAMhBTNJfgGxlVZBoV2ghBuR1LaZZyTqway5vj9KHRDl/Z1uOQQsYSiz+FayMxBXXEw==}
     engines: {node: '>=18'}
 
-  contentful-management@12.21.1:
-    resolution: {integrity: sha512-iDgKe5JU4DlscgoRub9Y/IG3q4YMungMohOd/jIFDSc1w3tt9+dXFcBaaeRzHtBTlIbvvb09ZVx3X+zjFZ+IMw==}
+  contentful-management@12.21.3:
+    resolution: {integrity: sha512-2QaTgomGO79C+Ud0ShDrgkZNSRay8SIuIKtfm4CH/MQ19SFZb+AFn4ybblIOs2cJr5Q71lNusjFCqBinJEKLqg==}
     engines: {node: '>=20'}
 
   contentful-resolve-response@2.0.1:
@@ -2495,11 +2494,14 @@ packages:
     peerDependencies:
       eslint: '>=5.0.0'
 
-  eslint-plugin-turbo@2.11.14:
-    resolution: {integrity: sha512-NzezS5WyMrn4I3fGQPhE+Cy899FfcNQYRVFTyDEA8sp8ieFi/lSNz8fQNEvHGOMctpN/GGZeTeWvbrS/tFKyBA==}
+  eslint-plugin-turbo@2.11.17:
+    resolution: {integrity: sha512-3KBEdMcDRiv73imnoSkpXmy0Z0icrdFi0cF5WgGUiItEkoiQcYlnVWLdfwdxYxtHRRblZ07zv7PihWwPIGKiwA==}
     peerDependencies:
       eslint: '>6.6.0'
       turbo: '>2.0.0'
+    peerDependenciesMeta:
+      eslint:
+        optional: true
 
   eslint-scope@9.1.3:
     resolution: {integrity: sha512-2xcpwhZm063GTeitwFjQM9AXfCFCNVJVMbvCmNbFs1H+Q8RTx/VkH3HvfvDmDAvg3xiThSTqZ7XcTMsLsHfitQ==}
@@ -3204,8 +3206,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lucide-react@1.91.0:
-    resolution: {integrity: sha512-v8ouIvdloBZ/EMVvyCNvQ9wipkMRlo0XKEotm8cQdquuZOwfhUdh8WFSdCJpejPrFGC6Pjv2PbFajRVH8oZ7Ug==}
+  lucide-react@1.94.0:
+    resolution: {integrity: sha512-24k8ZpNKUwjFWDVjNwywaE6Do7tWZNidqAk2oRWxvRd8u6xVOnmrcqUHpnwAJey76Kv3HHGZb0F/doLvuunJSQ==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.5.1 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -3424,13 +3426,13 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  playwright-core@1.66.0:
-    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.66.0:
-    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+  playwright@1.66.1:
+    resolution: {integrity: sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -3846,8 +3848,8 @@ packages:
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
-  turbo@2.11.14:
-    resolution: {integrity: sha512-Gbr1JioMrSQDTDOsDiyTslb5SHtmsoG51U9N10umeX/in6wvQL0Ph978WyMR1e4nc6L9j/xPFLdq/wMJRuEHbw==}
+  turbo@2.11.17:
+    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
 
   tw-animate-css@1.4.0:
@@ -4246,10 +4248,10 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@base-ui/react@1.9.0(@types/react@19.3.4)(date-fns@4.4.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@base-ui/react@1.10.0(@types/react@19.3.4)(date-fns@4.4.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@babel/runtime': 7.29.7
-      '@base-ui/utils': 0.5.0(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@base-ui/utils': 0.6.0(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@floating-ui/react-dom': 2.1.9(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@floating-ui/utils': 0.2.12
       react: 19.2.8
@@ -4259,7 +4261,7 @@ snapshots:
       '@types/react': 19.3.4
       date-fns: 4.4.0
 
-  '@base-ui/utils@0.5.0(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@base-ui/utils@0.6.0(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@floating-ui/utils': 0.2.12
@@ -4319,9 +4321,9 @@ snapshots:
 
   '@contentful/rich-text-types@17.3.0': {}
 
-  '@contentful/vercel-nextjs-toolkit@1.6.2(next@16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.0)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))':
+  '@contentful/vercel-nextjs-toolkit@1.6.2(next@16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))':
     dependencies:
-      next: 16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.0)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      next: 16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
 
   '@csstools/color-helpers@6.1.2': {}
 
@@ -4847,9 +4849,9 @@ snapshots:
 
   '@next/env@16.3.3': {}
 
-  '@next/env@16.5.1': {}
+  '@next/env@16.5.3': {}
 
-  '@next/eslint-plugin-next@16.5.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
+  '@next/eslint-plugin-next@16.5.3(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       fast-glob: 3.3.1
@@ -4919,18 +4921,18 @@ snapshots:
 
   '@pkgr/core@0.3.6': {}
 
-  '@playwright/test@1.66.0':
+  '@playwright/test@1.66.1':
     dependencies:
-      playwright: 1.66.0
+      playwright: 1.66.1
 
-  '@radix-ui/react-avatar@1.3.4(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@radix-ui/react-avatar@1.3.7(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@radix-ui/react-context': 1.3.2(@types/react@19.3.4)(react@19.2.8)
-      '@radix-ui/react-primitive': 2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
-      '@radix-ui/react-use-callback-ref': 1.1.7(@types/react@19.3.4)(react@19.2.8)
+      '@radix-ui/react-primitive': 2.2.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@radix-ui/react-use-callback-ref': 1.1.9(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@radix-ui/react-use-is-hydrated': 0.1.5(@types/react@19.3.4)(react@19.2.8)
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.2.8)
-      '@radix-ui/utils': 0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@radix-ui/react-use-layout-effect': 1.1.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@radix-ui/utils': 0.0.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
     optionalDependencies:
@@ -4949,19 +4951,19 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@radix-ui/react-primitive@2.2.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@radix-ui/react-primitive@2.2.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@radix-ui/react-slot': 1.5.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@radix-ui/react-slot': 1.5.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
     optionalDependencies:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
 
-  '@radix-ui/react-slot@1.5.3(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@radix-ui/react-slot@1.5.6(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@19.3.4)(react@19.2.8)
-      '@radix-ui/utils': 0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      '@radix-ui/utils': 0.0.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
     optionalDependencies:
       '@types/react': 19.3.4
@@ -4969,12 +4971,15 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@radix-ui/react-use-callback-ref@1.1.7(@types/react@19.3.4)(react@19.2.8)':
+  '@radix-ui/react-use-callback-ref@1.1.9(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@19.3.4)(react@19.2.8)
+      '@radix-ui/react-use-layout-effect': 1.1.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
     optionalDependencies:
       '@types/react': 19.3.4
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
 
   '@radix-ui/react-use-is-hydrated@0.1.5(@types/react@19.3.4)(react@19.2.8)':
     dependencies:
@@ -4982,13 +4987,17 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@radix-ui/react-use-layout-effect@1.1.6(@types/react@19.3.4)(react@19.2.8)':
+  '@radix-ui/react-use-layout-effect@1.1.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     dependencies:
+      '@radix-ui/utils': 0.0.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       react: 19.2.8
     optionalDependencies:
       '@types/react': 19.3.4
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
 
-  '@radix-ui/utils@0.0.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
+  '@radix-ui/utils@0.0.8(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)':
     optionalDependencies:
       '@types/react': 19.3.4
       '@types/react-dom': 19.3.0(@types/react@19.3.4)
@@ -5202,29 +5211,29 @@ snapshots:
       path-browserify: 1.0.1
       tinyglobby: 0.2.17
 
-  '@turbo/darwin-64@2.11.14':
+  '@turbo/darwin-64@2.11.17':
     optional: true
 
-  '@turbo/darwin-arm64@2.11.14':
+  '@turbo/darwin-arm64@2.11.17':
     optional: true
 
-  '@turbo/gen@2.11.14(@types/node@24.19.5)':
+  '@turbo/gen@2.11.17(@types/node@24.19.5)':
     dependencies:
       '@inquirer/prompts': 7.10.1(@types/node@24.19.5)
       esbuild: 0.28.2
     transitivePeerDependencies:
       - '@types/node'
 
-  '@turbo/linux-64@2.11.14':
+  '@turbo/linux-64@2.11.17':
     optional: true
 
-  '@turbo/linux-arm64@2.11.14':
+  '@turbo/linux-arm64@2.11.17':
     optional: true
 
-  '@turbo/windows-64@2.11.14':
+  '@turbo/windows-64@2.11.17':
     optional: true
 
-  '@turbo/windows-arm64@2.11.14':
+  '@turbo/windows-arm64@2.11.17':
     optional: true
 
   '@types/aria-query@5.0.4': {}
@@ -5643,7 +5652,7 @@ snapshots:
       '@oclif/plugin-help': 6.3.0
       contentful: 11.12.9(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       contentful-export: 7.22.5(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      contentful-management: 12.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      contentful-management: 12.21.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       fs-extra: 11.4.0
       lodash: 4.18.1
       ts-morph: 27.0.2
@@ -5776,7 +5785,7 @@ snapshots:
       - debug
       - supports-color
 
-  contentful-management@12.21.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
+  contentful-management@12.21.3(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1):
     dependencies:
       '@contentful/rich-text-types': 17.3.0
       axios: 1.19.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -6223,11 +6232,12 @@ snapshots:
     dependencies:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
 
-  eslint-plugin-turbo@2.11.14(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.14):
+  eslint-plugin-turbo@2.11.17(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(turbo@2.11.17):
     dependencies:
       dotenv: 16.0.3
+      turbo: 2.11.17
+    optionalDependencies:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
-      turbo: 2.11.14
 
   eslint-scope@9.1.3:
     dependencies:
@@ -6947,7 +6957,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lucide-react@1.91.0(@types/react@19.3.4)(react@19.2.8):
+  lucide-react@1.94.0(@types/react@19.3.4)(react@19.2.8):
     dependencies:
       react: 19.2.8
     optionalDependencies:
@@ -7024,7 +7034,7 @@ snapshots:
       react: 19.2.8
       react-dom: 19.2.8(react@19.2.8)
 
-  next@16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.0)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
+  next@16.3.3(@babel/core@7.29.7(supports-color@8.1.1))(@playwright/test@1.66.1)(@types/node@24.19.5)(babel-plugin-react-compiler@1.0.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8):
     dependencies:
       '@next/env': 16.3.3
       '@swc/helpers': 0.5.23
@@ -7043,7 +7053,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.3.3
       '@next/swc-win32-arm64-msvc': 16.3.3
       '@next/swc-win32-x64-msvc': 16.3.3
-      '@playwright/test': 1.66.0
+      '@playwright/test': 1.66.1
       babel-plugin-react-compiler: 1.0.0
       sharp: 0.35.3(@types/node@24.19.5)
     transitivePeerDependencies:
@@ -7156,11 +7166,11 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  playwright-core@1.66.0: {}
+  playwright-core@1.66.1: {}
 
-  playwright@1.66.0:
+  playwright@1.66.1:
     dependencies:
-      playwright-core: 1.66.0
+      playwright-core: 1.66.1
 
   possible-typed-array-names@1.1.0: {}
 
@@ -7649,14 +7659,14 @@ snapshots:
 
   tslib@2.8.1: {}
 
-  turbo@2.11.14:
+  turbo@2.11.17:
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.14
-      '@turbo/darwin-arm64': 2.11.14
-      '@turbo/linux-64': 2.11.14
-      '@turbo/linux-arm64': 2.11.14
-      '@turbo/windows-64': 2.11.14
-      '@turbo/windows-arm64': 2.11.14
+      '@turbo/darwin-64': 2.11.17
+      '@turbo/darwin-arm64': 2.11.17
+      '@turbo/linux-64': 2.11.17
+      '@turbo/linux-arm64': 2.11.17
+      '@turbo/windows-64': 2.11.17
+      '@turbo/windows-arm64': 2.11.17
 
   tw-animate-css@1.4.0: {}
 
